@@ -1,5 +1,7 @@
 # Semantic Communication with LDPC + LLM (Best-of)
 
+**Repository:** [HZ2University/Research-on-Adaptive-Semantic-Communication-Method-Based-on-Explicit-Semantic-Frames-and-Large-Langu](https://github.com/HZ2University/Research-on-Adaptive-Semantic-Communication-Method-Based-on-Explicit-Semantic-Frames-and-Large-Langu)
+
 End-to-end **text semantic communication** experiments: classical **LDPC + BPSK** over configurable channels (**AWGN**, **burst**, **impulsive**, **block erasure**), compared to a weak digital baseline and a proposed **LDPC + explicit semantic frame + LLM repair**, with **composite-fidelity best-of** selection among decoded / reconstructed candidates.
 
 Core code lives under [`semantic_comm/`](semantic_comm/).
