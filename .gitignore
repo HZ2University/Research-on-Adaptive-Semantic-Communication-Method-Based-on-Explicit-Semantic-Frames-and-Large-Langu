@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+*.so
+.Python
+venv/
+.env
+.env.*
+.venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDE / local tools
+.idea/
+.vscode/
+.claude/
+
+# Hugging Face / Torch caches (models downloaded at runtime)
+.cache/
+**/hub/
+**/transformers_cache/
+
+# Large model weights (keep small tokenizer exports if needed)
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Optional: regenerated experiment plots (keep JSON if you prefer)
+# semantic_comm/results/**/*.png
+
+# OS
+Thumbs.db
+.DS_Store

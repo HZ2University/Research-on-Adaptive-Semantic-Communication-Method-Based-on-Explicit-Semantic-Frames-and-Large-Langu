@@ -1,0 +1,23 @@
+torch>=2.0.0
+# NumPy 2.x 常与当前环境里“按 NumPy1 编译”的 Torch 二进制不兼容，会引发
+# 「Numpy is not available」「_ARRAY_API not found」，LLM encode 会直接失败。
+numpy>=1.24.0,<2.0
+matplotlib>=3.5.0
+scipy>=1.7.0
+pyldpc>=0.7.0                     # LDPC + log-BP (depends on numba)
+numba>=0.56.0                     # pyldpc decoder acceleration
+
+# Semantic evaluation metrics (paper core)
+sentence-transformers>=2.2.0   # SBERT cosine similarity
+bert-score>=0.3.13             # BERTScore F1
+
+# LLM stack
+transformers>=4.35.0           # HuggingFace models
+accelerate>=0.24.0             # multi-device inference
+sentencepiece>=0.1.99          # Qwen/LLaMA tokenizers
+
+# RX front-end lexical pool (wordfreq) + SBERT MiniLM cosine rerank (same ST stack as SBERT metrics)
+wordfreq>=3.1.0
+
+# GPU PyTorch (CUDA 12.x, Python <= 3.12)
+# pip install torch --index-url https://download.pytorch.org/whl/cu121
